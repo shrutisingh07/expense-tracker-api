@@ -27,6 +27,7 @@ A REST API built using Apidog for managing personal expenses.
 
 ## 📸 Preview
 
+![Expense Tracker API](api.png)
 
 ---
 
